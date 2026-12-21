@@ -1,0 +1,34 @@
+{
+  "name": "personal-infinite-canvas",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "proxy": "node scripts/local-proxy.mjs",
+    "proxy:stop": "node scripts/stop-proxy.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "test:e2e": "node scripts/chrome-e2e.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "build:web": "npm run typecheck && vite build --mode web",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@jitl/quickjs-singlefile-browser-release-sync": "0.32.0",
+    "proper-lockfile": "4.1.2",
+    "quickjs-emscripten-core": "0.32.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "saxes": "6.0.0",
+    "undici": "7.30.5"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  }
+}

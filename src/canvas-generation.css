@@ -1,0 +1,206 @@
+.canvas-nodes {
+  --canvas-generation-pulse: 2s;
+}
+
+.canvas-image-node:is(.is-generating, .is-queued) > .canvas-image-label {
+  height: var(--canvas-image-label-height);
+}
+
+.canvas-generation-badge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  height: 17px;
+  padding-inline: 5px;
+  border-radius: 4px;
+  background: #292929;
+  color: #e2e2e2;
+  font-size: 10px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.canvas-generation-spinner {
+  display: grid;
+  place-items: center;
+  width: 9px;
+  height: 9px;
+  animation: canvas-generation-spin 1s linear infinite;
+}
+
+.canvas-generation-spinner path {
+  stroke-dasharray: .16 1;
+  animation: canvas-generation-loader 1.5s linear infinite;
+}
+
+.canvas-generation-glass {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: inherit;
+  background: rgb(11 10 19 / .34);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.canvas-generation-stars {
+  position: absolute;
+  inset: 0;
+  animation: canvas-generation-drift 8s ease-in-out infinite;
+}
+
+.canvas-generation-star {
+  --canvas-star-diameter: calc(var(--canvas-star-size, 1.15px) * max(1, 2 * var(--canvas-ui-scale, 1)));
+  position: absolute;
+  width: var(--canvas-star-diameter);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: radial-gradient(circle closest-side, #faf8ff 50%, transparent);
+  opacity: var(--canvas-star-min-opacity, .14);
+  animation: canvas-generation-twinkle var(--canvas-generation-pulse) ease-in-out infinite;
+}
+
+.canvas-generation-star:nth-child(3n + 1) {
+  --canvas-star-size: 1.55px;
+  --canvas-star-min-opacity: .18;
+  --canvas-star-max-opacity: .82;
+}
+
+.canvas-generation-star:nth-child(3n + 2) {
+  --canvas-star-size: .95px;
+  --canvas-star-min-opacity: .09;
+  --canvas-star-max-opacity: .44;
+}
+
+.canvas-generation-glass[data-revealing] {
+  --canvas-reveal-feather: min(8px, 18%);
+  mask-image: linear-gradient(#fff 0 0), linear-gradient(90deg, transparent,
+    #fff var(--canvas-reveal-feather), #fff calc(100% - var(--canvas-reveal-feather)), transparent);
+  mask-size: 100% 100%, 0% 100%;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-composite: exclude;
+  animation: canvas-generation-reveal 460ms cubic-bezier(.4, 0, .25, 1) both;
+}
+
+.canvas-generation-outline {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 2;
+  height: var(--canvas-image-height);
+  mask: url('./assets/image-card/generation-outline-mask.svg') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.canvas-generation-outline::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--canvas-image-width) + var(--canvas-image-height));
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: conic-gradient(from 90deg, rgb(229 235 235 / .9), rgb(229 235 235 / .44) 10%,
+    rgb(229 235 235 / 0) 28% 85%, rgb(229 235 235 / .86) 96%, rgb(229 235 235 / .9));
+  animation: canvas-generation-spin var(--canvas-generation-pulse) linear infinite;
+}
+
+.canvas-generation-connection {
+  stroke-opacity: .75;
+  opacity: .3;
+  animation: canvas-generation-wire var(--canvas-generation-pulse) ease-in-out infinite;
+}
+
+@property --canvas-signal-progress {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+@property --canvas-tail-length {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 32px;
+}
+.canvas-generation-signal {
+  animation: canvas-generation-travel var(--canvas-generation-pulse) ease-in-out infinite;
+}
+.canvas-generation-head {
+  offset-anchor: 0 0;
+  offset-rotate: auto;
+  offset-distance: calc(var(--canvas-signal-progress) * 100%);
+}
+
+.canvas-generation-tail {
+  animation: canvas-generation-tail var(--canvas-generation-pulse) ease-in-out infinite;
+}
+.canvas-generation-tail > use {
+  --dash-length: calc(var(--tail-fraction) * var(--canvas-tail-length));
+  stroke-dasharray: var(--dash-length) calc(var(--wire-length) + 1px);
+  stroke-dashoffset: calc(var(--dash-length) - var(--canvas-signal-progress) * var(--wire-length));
+}
+
+.canvas-generation-spark {
+  animation: canvas-generation-spark var(--canvas-generation-pulse) ease-in-out infinite;
+}
+
+@keyframes canvas-generation-spin { to { transform: rotate(1turn); } }
+@keyframes canvas-generation-loader { 50% { stroke-dasharray: .98 1; } }
+
+@keyframes canvas-generation-twinkle {
+  50% { opacity: var(--canvas-star-max-opacity, .65); }
+}
+
+@keyframes canvas-generation-drift {
+  25% { transform: translate(-2px, .5px); }
+  50% { transform: translate(-.5px, -2.5px); }
+  75% { transform: translate(2px, -1.5px); }
+}
+
+@keyframes canvas-generation-reveal {
+  to { mask-size: 100% 100%, calc(100% + 16px) 100%; }
+}
+
+@keyframes canvas-generation-wire {
+  0%, 21%, 67.5%, 100% { opacity: .3; }
+  51% { opacity: .48; }
+}
+
+@keyframes canvas-generation-travel {
+  0%, 80%, 100% { --canvas-signal-progress: 0; }
+  21% { --canvas-signal-progress: 0; animation-timing-function: ease-in; }
+  51% { --canvas-signal-progress: 1; }
+  72.5% { --canvas-signal-progress: 1; animation-timing-function: linear; }
+}
+
+@keyframes canvas-generation-tail {
+  0%, 100% { opacity: .03; --canvas-tail-length: 3.84px; }
+  16% { opacity: .4; --canvas-tail-length: 7.68px; }
+  21% { opacity: .75; --canvas-tail-length: 10.24px; }
+  39% { opacity: .95; --canvas-tail-length: 35.2px; }
+  51% { opacity: .85; --canvas-tail-length: 32px; }
+  65% { opacity: 0; --canvas-tail-length: 4.8px; }
+  80% { --canvas-tail-length: 3.84px; }
+}
+
+@keyframes canvas-generation-spark {
+  0%, 100% { opacity: .12; transform: scale(.5, .6); }
+  16% { opacity: .8; transform: scale(1.6, 1.4); }
+  21% { opacity: 1; transform: scale(1); }
+  51% { transform: scale(1); }
+  56% { opacity: 1; }
+  56.5% { transform: scale(2.5, 1.8); }
+  71% { opacity: 0; transform: scale(3.5, 2.3); }
+  80% { transform: scale(.5, .6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-generation-outline::before, .canvas-generation-spinner, .canvas-generation-spinner path,
+  .canvas-generation-stars, .canvas-generation-star, .canvas-generation-glass[data-revealing],
+  .canvas-generation-connection, .canvas-generation-signal, .canvas-generation-tail, .canvas-generation-spark {
+    animation: none;
+  }
+
+  .canvas-generation-signal, .canvas-generation-glass[data-revealing] { display: none; }
+}

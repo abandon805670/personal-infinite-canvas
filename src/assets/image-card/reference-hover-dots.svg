@@ -1,0 +1,789 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="100" viewBox="0 0 178 100">
+  <!-- The two identical halves of the fixed Figma dot grid. -->
+  <defs>
+    <g id="reference-dots">
+      <g transform="translate(4.91 6.31)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.98" height="0.98" viewBox="0 0 0.98 0.98" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.49 0.98C0.76062 0.98 0.98 0.76062 0.98 0.49C0.98 0.219381 0.76062 0 0.49 0C0.219381 0 0 0.219381 0 0.49C0 0.76062 0.219381 0.98 0.49 0.98Z" fill="white" fill-opacity="0.574082"/>
+        </svg>
+      </g>
+      <g transform="translate(4.834 13.434)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.566 1.132C0.878593 1.132 1.132 0.878593 1.132 0.566C1.132 0.253407 0.878593 0 0.566 0C0.253407 0 0 0.253407 0 0.566C0 0.878593 0.253407 1.132 0.566 1.132Z" fill="white" fill-opacity="0.732449"/>
+        </svg>
+      </g>
+      <g transform="translate(4.757 20.557)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643 1.286C0.998119 1.286 1.286 0.998121 1.286 0.643002C1.286 0.287882 0.998119 0 0.643 0C0.287881 0 0 0.287882 0 0.643002C0 0.998121 0.287881 1.286 0.643 1.286Z" fill="white" fill-opacity="0.910612"/>
+        </svg>
+      </g>
+      <g transform="translate(4.9 27.9)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.593878"/>
+        </svg>
+      </g>
+      <g transform="translate(4.824 35.024)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.152" viewBox="0 0 1.152 1.152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.576 1.152C0.894116 1.152 1.152 0.894116 1.152 0.576C1.152 0.257884 0.894116 0 0.576 0C0.257884 0 0 0.257884 0 0.576C0 0.894116 0.257884 1.152 0.576 1.152Z" fill="white" fill-opacity="0.752245"/>
+        </svg>
+      </g>
+      <g transform="translate(4.748 42.148)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.29191 0 0 0.291911 0 0.652C0 1.01209 0.29191 1.304 0.652 1.304Z" fill="white" fill-opacity="0.930408"/>
+        </svg>
+      </g>
+      <g transform="translate(4.891 49.491)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.018" height="1.018" viewBox="0 0 1.018 1.018" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.509 1.018C0.790113 1.018 1.018 0.790112 1.018 0.508999C1.018 0.227886 0.790113 0 0.509 0C0.227887 0 0 0.227886 0 0.508999C0 0.790112 0.227887 1.018 0.509 1.018Z" fill="white" fill-opacity="0.613673"/>
+        </svg>
+      </g>
+      <g transform="translate(4.815 56.615)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.585 1.17C0.908087 1.17 1.17 0.908086 1.17 0.584999C1.17 0.261912 0.908087 0 0.585 0C0.261913 0 0 0.261912 0 0.584999C0 0.908086 0.261913 1.17 0.585 1.17Z" fill="white" fill-opacity="0.772041"/>
+        </svg>
+      </g>
+      <g transform="translate(4.738 63.738)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.324" viewBox="0 0 1.324 1.324" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.662 1.324C1.02761 1.324 1.324 1.02762 1.324 0.662003C1.324 0.29639 1.02761 0 0.662 0C0.296388 0 0 0.29639 0 0.662003C0 1.02762 0.296388 1.324 0.662 1.324Z" fill="white" fill-opacity="0.950204"/>
+        </svg>
+      </g>
+      <g transform="translate(4.881 71.081)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.519 1.038C0.805636 1.038 1.038 0.805633 1.038 0.518997C1.038 0.232361 0.805636 0 0.519 0C0.232364 0 0 0.232361 0 0.518997C0 0.805633 0.232364 1.038 0.519 1.038Z" fill="white" fill-opacity="0.633469"/>
+        </svg>
+      </g>
+      <g transform="translate(4.805 78.205)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.19" height="1.18999" viewBox="0 0 1.19 1.18999" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.595 1.18999C0.92361 1.18999 1.19 0.923611 1.19 0.595001C1.19 0.266392 0.92361 0 0.595 0C0.266391 0 0 0.266392 0 0.595001C0 0.923611 0.266391 1.18999 0.595 1.18999Z" fill="white" fill-opacity="0.811633"/>
+        </svg>
+      </g>
+      <g transform="translate(4.729 85.329)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671 1.342C1.04158 1.342 1.342 1.04158 1.342 0.670998C1.342 0.300415 1.04158 0 0.671 0C0.300417 0 0 0.300415 0 0.670998C0 1.04158 0.300417 1.342 0.671 1.342Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(4.872 92.672)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.653265"/>
+        </svg>
+      </g>
+      <g transform="translate(12.1 6.3)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.550419"/>
+        </svg>
+      </g>
+      <g transform="translate(11.957 13.357)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643001 1.286C0.99812 1.286 1.286 0.998119 1.286 0.643C1.286 0.287881 0.99812 0 0.643001 0C0.287882 0 0 0.287881 0 0.643C0 0.998119 0.287882 1.286 0.643001 1.286Z" fill="white" fill-opacity="0.848186"/>
+        </svg>
+      </g>
+      <g transform="translate(12.034 20.634)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.566 1.132C0.878593 1.132 1.132 0.878593 1.132 0.566C1.132 0.253407 0.878593 0 0.566 0C0.253407 0 0 0.253407 0 0.566C0 0.878593 0.253407 1.132 0.566 1.132Z" fill="white" fill-opacity="0.690279"/>
+        </svg>
+      </g>
+      <g transform="translate(12.11 27.91)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.98" height="0.98" viewBox="0 0 0.98 0.98" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.490001 0.98C0.76062 0.98 0.98 0.760619 0.98 0.49C0.98 0.21938 0.76062 0 0.490001 0C0.219381 0 0 0.21938 0 0.49C0 0.760619 0.219381 0.98 0.490001 0.98Z" fill="white" fill-opacity="0.52786"/>
+        </svg>
+      </g>
+      <g transform="translate(11.967 34.967)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.633 1.266C0.982597 1.266 1.266 0.982596 1.266 0.632999C1.266 0.283403 0.982597 0 0.633 0C0.283404 0 0 0.283403 0 0.632999C0 0.982596 0.283404 1.266 0.633 1.266Z" fill="white" fill-opacity="0.83014"/>
+        </svg>
+      </g>
+      <g transform="translate(12.043 42.243)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.114" height="1.114" viewBox="0 0 1.114 1.114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.557 1.114C0.864623 1.114 1.114 0.864622 1.114 0.556999C1.114 0.249377 0.864623 0 0.557 0C0.249378 0 0 0.249377 0 0.556999C0 0.864622 0.249378 1.114 0.557 1.114Z" fill="white" fill-opacity="0.667721"/>
+        </svg>
+      </g>
+      <g transform="translate(11.9 49.3)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700001 1.4C1.0866 1.4 1.4 1.0866 1.4 0.700001C1.4 0.313401 1.0866 0 0.700001 0C0.313401 0 0 0.313401 0 0.700001C0 1.0866 0.313401 1.4 0.700001 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(11.976 56.576)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.624001 1.248C0.968626 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968626 0 0.624001 0C0.279375 0 0 0.279375 0 0.624001C0 0.968626 0.279375 1.248 0.624001 1.248Z" fill="white" fill-opacity="0.807581"/>
+        </svg>
+      </g>
+      <g transform="translate(12.053 63.853)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.547 1.094C0.8491 1.094 1.094 0.849101 1.094 0.547001C1.094 0.244901 0.8491 0 0.547 0C0.2449 0 0 0.244901 0 0.547001C0 0.849101 0.2449 1.094 0.547 1.094Z" fill="white" fill-opacity="0.649674"/>
+        </svg>
+      </g>
+      <g transform="translate(11.91 70.91)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.690001 1.38C1.07108 1.38 1.38 1.07107 1.38 0.689995C1.38 0.308918 1.07108 0 0.690001 0C0.308924 0 0 0.308918 0 0.689995C0 1.07107 0.308924 1.38 0.690001 1.38Z" fill="white" fill-opacity="0.947442"/>
+        </svg>
+      </g>
+      <g transform="translate(11.986 78.186)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.614 1.228C0.953103 1.228 1.228 0.953109 1.228 0.614006C1.228 0.274903 0.953103 0 0.614 0C0.274897 0 0 0.274903 0 0.614006C0 0.953109 0.274897 1.228 0.614 1.228Z" fill="white" fill-opacity="0.789535"/>
+        </svg>
+      </g>
+      <g transform="translate(12.062 85.462)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.076" height="1.076" viewBox="0 0 1.076 1.076" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.538 1.076C0.835129 1.076 1.076 0.835131 1.076 0.538002C1.076 0.240873 0.835129 0 0.538 0C0.240871 0 0 0.240873 0 0.538002C0 0.835131 0.240871 1.076 0.538 1.076Z" fill="white" fill-opacity="0.627116"/>
+        </svg>
+      </g>
+      <g transform="translate(11.919 92.519)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.362" height="1.362" viewBox="0 0 1.362 1.362" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.681001 1.362C1.05711 1.362 1.362 1.05711 1.362 0.681C1.362 0.304894 1.05711 0 0.681001 0C0.304895 0 0 0.304894 0 0.681C0 1.05711 0.304895 1.362 0.681001 1.362Z" fill="white" fill-opacity="0.929395"/>
+        </svg>
+      </g>
+      <g transform="translate(19.291 6.291)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.018" height="1.018" viewBox="0 0 1.018 1.018" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.508999 1.018C0.790112 1.018 1.018 0.790113 1.018 0.509C1.018 0.227887 0.790112 0 0.508999 0C0.227886 0 0 0.227887 0 0.509C0 0.790113 0.227886 1.018 0.508999 1.018Z" fill="white" fill-opacity="0.568773"/>
+        </svg>
+      </g>
+      <g transform="translate(19.3 13.5)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.548932"/>
+        </svg>
+      </g>
+      <g transform="translate(19.31 20.71)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.980001" height="0.980001" viewBox="0 0 0.980001 0.980001" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.49 0.980001C0.760619 0.980001 0.980001 0.760621 0.980001 0.490002C0.980001 0.219382 0.760619 0 0.49 0C0.21938 0 0 0.219382 0 0.490002C0 0.760621 0.21938 0.980001 0.49 0.980001Z" fill="white" fill-opacity="0.529091"/>
+        </svg>
+      </g>
+      <g transform="translate(19.1 27.7)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.699999 1.4C1.0866 1.4 1.4 1.0866 1.4 0.699999C1.4 0.3134 1.0866 0 0.699999 0C0.3134 0 0 0.3134 0 0.699999C0 1.0866 0.3134 1.4 0.699999 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(19.11 34.91)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.689999 1.38C1.07108 1.38 1.38 1.07108 1.38 0.689999C1.38 0.308922 1.07108 0 0.689999 0C0.308922 0 0 0.308922 0 0.689999C0 1.07108 0.308922 1.38 0.689999 1.38Z" fill="white" fill-opacity="0.950159"/>
+        </svg>
+      </g>
+      <g transform="translate(19.119 42.119)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.362" height="1.362" viewBox="0 0 1.362 1.362" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.681 1.362C1.05711 1.362 1.362 1.05711 1.362 0.681C1.362 0.304894 1.05711 0 0.681 0C0.304894 0 0 0.304894 0 0.681C0 1.05711 0.304894 1.362 0.681 1.362Z" fill="white" fill-opacity="0.930318"/>
+        </svg>
+      </g>
+      <g transform="translate(19.129 49.329)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671 1.342C1.04158 1.342 1.342 1.04158 1.342 0.671001C1.342 0.300418 1.04158 0 0.671 0C0.300416 0 0 0.300418 0 0.671001C0 1.04158 0.300416 1.342 0.671 1.342Z" fill="white" fill-opacity="0.910477"/>
+        </svg>
+      </g>
+      <g transform="translate(19.138 56.538)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.324" viewBox="0 0 1.324 1.324" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.661999 1.324C1.02761 1.324 1.324 1.02762 1.324 0.662003C1.324 0.29639 1.02761 0 0.661999 0C0.296386 0 0 0.29639 0 0.662003C0 1.02762 0.296386 1.324 0.661999 1.324Z" fill="white" fill-opacity="0.890636"/>
+        </svg>
+      </g>
+      <g transform="translate(19.148 63.748)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.651999 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.651999 0C0.291909 0 0 0.291911 0 0.652C0 1.01209 0.291909 1.304 0.651999 1.304Z" fill="white" fill-opacity="0.870795"/>
+        </svg>
+      </g>
+      <g transform="translate(19.157 70.957)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643 1.286C0.998119 1.286 1.286 0.998117 1.286 0.642998C1.286 0.287879 0.998119 0 0.643 0C0.287881 0 0 0.287879 0 0.642998C0 0.998117 0.287881 1.286 0.643 1.286Z" fill="white" fill-opacity="0.850955"/>
+        </svg>
+      </g>
+      <g transform="translate(19.167 78.167)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632999 1.266C0.982596 1.266 1.266 0.982599 1.266 0.633003C1.266 0.283407 0.982596 0 0.632999 0C0.283403 0 0 0.283407 0 0.633003C0 0.982599 0.283403 1.266 0.632999 1.266Z" fill="white" fill-opacity="0.831114"/>
+        </svg>
+      </g>
+      <g transform="translate(19.176 85.376)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.623999 1.248C0.968624 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968624 0 0.623999 0C0.279373 0 0 0.279375 0 0.624001C0 0.968626 0.279373 1.248 0.623999 1.248Z" fill="white" fill-opacity="0.809068"/>
+        </svg>
+      </g>
+      <g transform="translate(19.186 92.586)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.613998 1.228C0.953101 1.228 1.228 0.953101 1.228 0.613998C1.228 0.274896 0.953101 0 0.613998 0C0.274896 0 0 0.274896 0 0.613998C0 0.953101 0.274896 1.228 0.613998 1.228Z" fill="white" fill-opacity="0.789227"/>
+        </svg>
+      </g>
+      <g transform="translate(26.481 6.281)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.518999 1.038C0.805635 1.038 1.038 0.805636 1.038 0.519C1.038 0.232364 0.805635 0 0.518999 0C0.232363 0 0 0.232364 0 0.519C0 0.805636 0.232363 1.038 0.518999 1.038Z" fill="white" fill-opacity="0.589185"/>
+        </svg>
+      </g>
+      <g transform="translate(26.424 13.424)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.152" viewBox="0 0 1.152 1.152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.576 1.152C0.894116 1.152 1.152 0.894116 1.152 0.576C1.152 0.257884 0.894116 0 0.576 0C0.257884 0 0 0.257884 0 0.576C0 0.894116 0.257884 1.152 0.576 1.152Z" fill="white" fill-opacity="0.709896"/>
+        </svg>
+      </g>
+      <g transform="translate(26.367 20.567)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632999 1.266C0.982596 1.266 1.266 0.982598 1.266 0.633001C1.266 0.283405 0.982596 0 0.632999 0C0.283403 0 0 0.283405 0 0.633001C0 0.982598 0.283403 1.266 0.632999 1.266Z" fill="white" fill-opacity="0.82917"/>
+        </svg>
+      </g>
+      <g transform="translate(26.31 27.71)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.690001 1.38C1.07108 1.38 1.38 1.07108 1.38 0.690001C1.38 0.308924 1.07108 0 0.690001 0C0.308924 0 0 0.308924 0 0.690001C0 1.07108 0.308924 1.38 0.690001 1.38Z" fill="white" fill-opacity="0.949881"/>
+        </svg>
+      </g>
+      <g transform="translate(26.472 35.072)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.609304"/>
+        </svg>
+      </g>
+      <g transform="translate(26.415 42.215)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17C0.908086 1.17 1.17 0.908086 1.17 0.584999C1.17 0.261912 0.908086 0 0.584999 0C0.261912 0 0 0.261912 0 0.584999C0 0.908086 0.261912 1.17 0.584999 1.17Z" fill="white" fill-opacity="0.730015"/>
+        </svg>
+      </g>
+      <g transform="translate(26.357 49.357)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643 1.286C0.998119 1.286 1.286 0.998121 1.286 0.643002C1.286 0.287882 0.998119 0 0.643 0C0.287881 0 0 0.287882 0 0.643002C0 0.998121 0.287881 1.286 0.643 1.286Z" fill="white" fill-opacity="0.849289"/>
+        </svg>
+      </g>
+      <g transform="translate(26.3 56.5)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700001 1.4C1.0866 1.4 1.4 1.0866 1.4 0.700001C1.4 0.313401 1.0866 0 0.700001 0C0.313401 0 0 0.313401 0 0.700001C0 1.0866 0.313401 1.4 0.700001 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(26.462 63.862)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.076" height="1.076" viewBox="0 0 1.076 1.076" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.538 1.076C0.835129 1.076 1.076 0.835131 1.076 0.538002C1.076 0.240873 0.835129 0 0.538 0C0.240871 0 0 0.240873 0 0.538002C0 0.835131 0.240871 1.076 0.538 1.076Z" fill="white" fill-opacity="0.629422"/>
+        </svg>
+      </g>
+      <g transform="translate(26.405 71.005)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.19" height="1.19" viewBox="0 0 1.19 1.19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.594999 1.19C0.923609 1.19 1.19 0.923611 1.19 0.595001C1.19 0.266392 0.923609 0 0.594999 0C0.26639 0 0 0.266392 0 0.595001C0 0.923611 0.26639 1.19 0.594999 1.19Z" fill="white" fill-opacity="0.750133"/>
+        </svg>
+      </g>
+      <g transform="translate(26.348 78.148)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.869407"/>
+        </svg>
+      </g>
+      <g transform="translate(26.51 85.51)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.98" height="0.979996" viewBox="0 0 0.98 0.979996" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.49 0.979996C0.760619 0.979996 0.98 0.760617 0.98 0.489998C0.98 0.219378 0.760619 0 0.49 0C0.21938 0 0 0.219378 0 0.489998C0 0.760617 0.21938 0.979996 0.49 0.979996Z" fill="white" fill-opacity="0.52883"/>
+        </svg>
+      </g>
+      <g transform="translate(26.453 92.653)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.547001 1.094C0.849101 1.094 1.094 0.849097 1.094 0.546997C1.094 0.244897 0.849101 0 0.547001 0C0.244901 0 0 0.244897 0 0.546997C0 0.849097 0.244901 1.094 0.547001 1.094Z" fill="white" fill-opacity="0.649541"/>
+        </svg>
+      </g>
+      <g transform="translate(33.672 6.272)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819607 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819607 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.609746"/>
+        </svg>
+      </g>
+      <g transform="translate(33.548 13.348)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.870427"/>
+        </svg>
+      </g>
+      <g transform="translate(33.643 20.643)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.114" height="1.114" viewBox="0 0 1.114 1.114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.556999 1.114C0.864622 1.114 1.114 0.864624 1.114 0.557001C1.114 0.249379 0.864622 0 0.556999 0C0.249377 0 0 0.249379 0 0.557001C0 0.864624 0.249377 1.114 0.556999 1.114Z" fill="white" fill-opacity="0.669043"/>
+        </svg>
+      </g>
+      <g transform="translate(33.519 27.719)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.362" height="1.362" viewBox="0 0 1.362 1.362" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.681 1.362C1.05711 1.362 1.362 1.05711 1.362 0.681C1.362 0.304894 1.05711 0 0.681 0C0.304894 0 0 0.304894 0 0.681C0 1.05711 0.304894 1.362 0.681 1.362Z" fill="white" fill-opacity="0.929723"/>
+        </svg>
+      </g>
+      <g transform="translate(33.615 35.015)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17C0.908086 1.17 1.17 0.908086 1.17 0.584999C1.17 0.261912 0.908086 0 0.584999 0C0.261912 0 0 0.261912 0 0.584999C0 0.908086 0.261912 1.17 0.584999 1.17Z" fill="white" fill-opacity="0.729458"/>
+        </svg>
+      </g>
+      <g transform="translate(33.71 42.31)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.98" height="0.98" viewBox="0 0 0.98 0.98" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.490002 0.98C0.760621 0.98 0.98 0.760617 0.98 0.489998C0.98 0.219378 0.760621 0 0.490002 0C0.219382 0 0 0.219378 0 0.489998C0 0.760617 0.219382 0.98 0.490002 0.98Z" fill="white" fill-opacity="0.529193"/>
+        </svg>
+      </g>
+      <g transform="translate(33.586 49.386)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.614002 1.228C0.953105 1.228 1.228 0.953101 1.228 0.613998C1.228 0.274896 0.953105 0 0.614002 0C0.274899 0 0 0.274896 0 0.613998C0 0.953101 0.274899 1.228 0.614002 1.228Z" fill="white" fill-opacity="0.789873"/>
+        </svg>
+      </g>
+      <g transform="translate(33.681 56.681)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.519001 1.038C0.805637 1.038 1.038 0.805637 1.038 0.519001C1.038 0.232365 0.805637 0 0.519001 0C0.232365 0 0 0.232365 0 0.519001C0 0.805637 0.232365 1.038 0.519001 1.038Z" fill="white" fill-opacity="0.589608"/>
+        </svg>
+      </g>
+      <g transform="translate(33.557 63.757)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643002 1.286C0.998121 1.286 1.286 0.998121 1.286 0.643002C1.286 0.287882 0.998121 0 0.643002 0C0.287882 0 0 0.287882 0 0.643002C0 0.998121 0.287882 1.286 0.643002 1.286Z" fill="white" fill-opacity="0.850288"/>
+        </svg>
+      </g>
+      <g transform="translate(33.653 71.053)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.547001 1.094C0.849101 1.094 1.094 0.849097 1.094 0.546997C1.094 0.244897 0.849101 0 0.547001 0C0.244901 0 0 0.244897 0 0.546997C0 0.849097 0.244901 1.094 0.547001 1.094Z" fill="white" fill-opacity="0.648904"/>
+        </svg>
+      </g>
+      <g transform="translate(33.529 78.129)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671001 1.342C1.04158 1.342 1.342 1.04159 1.342 0.671005C1.342 0.300422 1.04158 0 0.671001 0C0.300418 0 0 0.300422 0 0.671005C0 1.04159 0.300418 1.342 0.671001 1.342Z" fill="white" fill-opacity="0.909585"/>
+        </svg>
+      </g>
+      <g transform="translate(33.624 85.424)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.15199" viewBox="0 0 1.152 1.15199" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.576 1.15199C0.894116 1.15199 1.152 0.894112 1.152 0.575996C1.152 0.25788 0.894116 0 0.576 0C0.257884 0 0 0.25788 0 0.575996C0 0.894112 0.257884 1.15199 0.576 1.15199Z" fill="white" fill-opacity="0.70932"/>
+        </svg>
+      </g>
+      <g transform="translate(33.5 92.5)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700001 1.4C1.0866 1.4 1.4 1.0866 1.4 0.699997C1.4 0.313398 1.0866 0 0.700001 0C0.313401 0 0 0.313398 0 0.699997C0 1.0866 0.313401 1.4 0.700001 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(40.862 6.262)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.076" height="1.076" viewBox="0 0 1.076 1.076" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.538002 1.076C0.835131 1.076 1.076 0.835129 1.076 0.538C1.076 0.240871 0.835131 0 0.538002 0C0.240873 0 0 0.240871 0 0.538C0 0.835129 0.240873 1.076 0.538002 1.076Z" fill="white" fill-opacity="0.629754"/>
+        </svg>
+      </g>
+      <g transform="translate(40.891 13.491)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.018" height="1.018" viewBox="0 0 1.018 1.018" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.509003 1.018C0.790116 1.018 1.018 0.790113 1.018 0.509C1.018 0.227887 0.790116 0 0.509003 0C0.22789 0 0 0.227887 0 0.509C0 0.790113 0.22789 1.018 0.509003 1.018Z" fill="white" fill-opacity="0.569067"/>
+        </svg>
+      </g>
+      <g transform="translate(40.7 20.5)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700001 1.4C1.0866 1.4 1.4 1.0866 1.4 0.700001C1.4 0.313401 1.0866 0 0.700001 0C0.313401 0 0 0.313401 0 0.700001C0 1.0866 0.313401 1.4 0.700001 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(40.729 27.729)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671001 1.342C1.04158 1.342 1.342 1.04158 1.342 0.671C1.342 0.300416 1.04158 0 0.671001 0C0.300418 0 0 0.300416 0 0.671C0 1.04158 0.300418 1.342 0.671001 1.342Z" fill="white" fill-opacity="0.910308"/>
+        </svg>
+      </g>
+      <g transform="translate(40.757 34.957)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643002 1.286C0.998121 1.286 1.286 0.998117 1.286 0.642998C1.286 0.287879 0.998121 0 0.643002 0C0.287882 0 0 0.287879 0 0.642998C0 0.998117 0.287882 1.286 0.643002 1.286Z" fill="white" fill-opacity="0.84962"/>
+        </svg>
+      </g>
+      <g transform="translate(40.786 42.186)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.614002 1.228C0.953105 1.228 1.228 0.953101 1.228 0.613998C1.228 0.274896 0.953105 0 0.614002 0C0.274899 0 0 0.274896 0 0.613998C0 0.953101 0.274899 1.228 0.614002 1.228Z" fill="white" fill-opacity="0.789928"/>
+        </svg>
+      </g>
+      <g transform="translate(40.815 49.415)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.585003 1.17C0.90809 1.17 1.17 0.908086 1.17 0.584999C1.17 0.261912 0.90809 0 0.585003 0C0.261916 0 0 0.261912 0 0.584999C0 0.908086 0.261916 1.17 0.585003 1.17Z" fill="white" fill-opacity="0.730236"/>
+        </svg>
+      </g>
+      <g transform="translate(40.843 56.643)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.114" height="1.114" viewBox="0 0 1.114 1.114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.557003 1.114C0.864626 1.114 1.114 0.864622 1.114 0.556999C1.114 0.249377 0.864626 0 0.557003 0C0.24938 0 0 0.249377 0 0.556999C0 0.864622 0.24938 1.114 0.557003 1.114Z" fill="white" fill-opacity="0.669549"/>
+        </svg>
+      </g>
+      <g transform="translate(40.872 63.872)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.609856"/>
+        </svg>
+      </g>
+      <g transform="translate(40.9 71.1)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.549169"/>
+        </svg>
+      </g>
+      <g transform="translate(40.71 78.11)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.690002 1.38C1.07108 1.38 1.38 1.07108 1.38 0.690002C1.38 0.308926 1.07108 0 0.690002 0C0.308926 0 0 0.308926 0 0.690002C0 1.07108 0.308926 1.38 0.690002 1.38Z" fill="white" fill-opacity="0.950103"/>
+        </svg>
+      </g>
+      <g transform="translate(40.738 85.338)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.32401" viewBox="0 0 1.324 1.32401" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.662003 1.32401C1.02762 1.32401 1.324 1.02762 1.324 0.662003C1.324 0.29639 1.02762 0 0.662003 0C0.29639 0 0 0.29639 0 0.662003C0 1.02762 0.29639 1.32401 0.662003 1.32401Z" fill="white" fill-opacity="0.89041"/>
+        </svg>
+      </g>
+      <g transform="translate(40.767 92.567)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.633003 1.266C0.982599 1.266 1.266 0.982592 1.266 0.632996C1.266 0.283399 0.982599 0 0.633003 0C0.283407 0 0 0.283399 0 0.632996C0 0.982592 0.283407 1.266 0.633003 1.266Z" fill="white" fill-opacity="0.829723"/>
+        </svg>
+      </g>
+      <g transform="translate(48.053 6.253)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.546997 1.094C0.849097 1.094 1.094 0.8491 1.094 0.547C1.094 0.244901 0.849097 0 0.546997 0C0.244897 0 0 0.244901 0 0.547C0 0.8491 0.244897 1.094 0.546997 1.094Z" fill="white" fill-opacity="0.649651"/>
+        </svg>
+      </g>
+      <g transform="translate(48.015 13.415)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17C0.908086 1.17 1.17 0.908087 1.17 0.585C1.17 0.261913 0.908086 0 0.584999 0C0.261912 0 0 0.261913 0 0.585C0 0.908087 0.261912 1.17 0.584999 1.17Z" fill="white" fill-opacity="0.730236"/>
+        </svg>
+      </g>
+      <g transform="translate(47.976 20.576)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.623997 1.248C0.968622 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968622 0 0.623997 0C0.279371 0 0 0.279375 0 0.624001C0 0.968626 0.279371 1.248 0.623997 1.248Z" fill="white" fill-opacity="0.809826"/>
+        </svg>
+      </g>
+      <g transform="translate(47.938 27.738)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.324" viewBox="0 0 1.324 1.324" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.661999 1.324C1.02761 1.324 1.324 1.02761 1.324 0.661999C1.324 0.296386 1.02761 0 0.661999 0C0.296386 0 0 0.296386 0 0.661999C0 1.02761 0.296386 1.324 0.661999 1.324Z" fill="white" fill-opacity="0.89041"/>
+        </svg>
+      </g>
+      <g transform="translate(47.9 34.9)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.699997 1.4C1.0866 1.4 1.4 1.0866 1.4 0.699997C1.4 0.313398 1.0866 0 0.699997 0C0.313398 0 0 0.313398 0 0.699997C0 1.0866 0.313398 1.4 0.699997 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(48.081 42.281)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.518997 1.038C0.805633 1.038 1.038 0.805637 1.038 0.519001C1.038 0.232365 0.805633 0 0.518997 0C0.232361 0 0 0.232365 0 0.519001C0 0.805637 0.232361 1.038 0.518997 1.038Z" fill="white" fill-opacity="0.589959"/>
+        </svg>
+      </g>
+      <g transform="translate(48.043 49.443)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.114" height="1.114" viewBox="0 0 1.114 1.114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.556999 1.114C0.864622 1.114 1.114 0.864622 1.114 0.556999C1.114 0.249377 0.864622 0 0.556999 0C0.249377 0 0 0.249377 0 0.556999C0 0.864622 0.249377 1.114 0.556999 1.114Z" fill="white" fill-opacity="0.669549"/>
+        </svg>
+      </g>
+      <g transform="translate(48.005 56.605)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.19" height="1.19" viewBox="0 0 1.19 1.19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.594997 1.19C0.923607 1.19 1.19 0.923611 1.19 0.595001C1.19 0.266392 0.923607 0 0.594997 0C0.266388 0 0 0.266392 0 0.595001C0 0.923611 0.266388 1.19 0.594997 1.19Z" fill="white" fill-opacity="0.750133"/>
+        </svg>
+      </g>
+      <g transform="translate(47.967 63.767)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632999 1.266C0.982596 1.266 1.266 0.982599 1.266 0.633003C1.266 0.283407 0.982596 0 0.632999 0C0.283403 0 0 0.283407 0 0.633003C0 0.982599 0.283403 1.266 0.632999 1.266Z" fill="white" fill-opacity="0.829723"/>
+        </svg>
+      </g>
+      <g transform="translate(47.929 70.929)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.670998 1.342C1.04158 1.342 1.342 1.04158 1.342 0.670998C1.342 0.300415 1.04158 0 0.670998 0C0.300415 0 0 0.300415 0 0.670998C0 1.04158 0.300415 1.342 0.670998 1.342Z" fill="white" fill-opacity="0.910308"/>
+        </svg>
+      </g>
+      <g transform="translate(48.11 78.31)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.98" height="0.980003" viewBox="0 0 0.98 0.980003" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.489998 0.980003C0.760617 0.980003 0.98 0.760625 0.98 0.490005C0.98 0.219386 0.760617 0 0.489998 0C0.219378 0 0 0.219386 0 0.490005C0 0.760625 0.219378 0.980003 0.489998 0.980003Z" fill="white" fill-opacity="0.529272"/>
+        </svg>
+      </g>
+      <g transform="translate(48.072 85.472)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.609856"/>
+        </svg>
+      </g>
+      <g transform="translate(48.034 92.634)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.565998 1.132C0.878591 1.132 1.132 0.878587 1.132 0.565994C1.132 0.253401 0.878591 0 0.565998 0C0.253405 0 0 0.253401 0 0.565994C0 0.878587 0.253405 1.132 0.565998 1.132Z" fill="white" fill-opacity="0.689446"/>
+        </svg>
+      </g>
+      <g transform="translate(55.243 6.243)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.114" height="1.114" viewBox="0 0 1.114 1.114" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.556999 1.114C0.864622 1.114 1.114 0.864623 1.114 0.557C1.114 0.249378 0.864622 0 0.556999 0C0.249377 0 0 0.249378 0 0.557C0 0.864623 0.249377 1.114 0.556999 1.114Z" fill="white" fill-opacity="0.729635"/>
+        </svg>
+      </g>
+      <g transform="translate(55.138 13.338)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.324" viewBox="0 0 1.324 1.324" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.661999 1.324C1.02761 1.324 1.324 1.02761 1.324 0.662C1.324 0.296387 1.02761 0 0.661999 0C0.296386 0 0 0.296387 0 0.662C0 1.02761 0.296386 1.324 0.661999 1.324Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(55.253 20.653)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.547001 1.094C0.849101 1.094 1.094 0.849101 1.094 0.547001C1.094 0.244901 0.849101 0 0.547001 0C0.244901 0 0 0.244901 0 0.547001C0 0.849101 0.244901 1.094 0.547001 1.094Z" fill="white" fill-opacity="0.707673"/>
+        </svg>
+      </g>
+      <g transform="translate(55.148 27.748)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.949258"/>
+        </svg>
+      </g>
+      <g transform="translate(55.262 35.062)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.076" height="1.076" viewBox="0 0 1.076 1.076" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.537998 1.076C0.835127 1.076 1.076 0.835127 1.076 0.537998C1.076 0.240869 0.835127 0 0.537998 0C0.240869 0 0 0.240869 0 0.537998C0 0.835127 0.240869 1.076 0.537998 1.076Z" fill="white" fill-opacity="0.686931"/>
+        </svg>
+      </g>
+      <g transform="translate(55.157 42.157)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.642998 1.286C0.998117 1.286 1.286 0.998117 1.286 0.642998C1.286 0.287879 0.998117 0 0.642998 0C0.287879 0 0 0.287879 0 0.642998C0 0.998117 0.287879 1.286 0.642998 1.286Z" fill="white" fill-opacity="0.927296"/>
+        </svg>
+      </g>
+      <g transform="translate(55.272 49.472)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.664969"/>
+        </svg>
+      </g>
+      <g transform="translate(55.167 56.567)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632999 1.266C0.982596 1.266 1.266 0.982596 1.266 0.632999C1.266 0.283403 0.982596 0 0.632999 0C0.283403 0 0 0.283403 0 0.632999C0 0.982596 0.283403 1.266 0.632999 1.266Z" fill="white" fill-opacity="0.905333"/>
+        </svg>
+      </g>
+      <g transform="translate(55.281 63.881)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.519001 1.038C0.805637 1.038 1.038 0.805637 1.038 0.519001C1.038 0.232365 0.805637 0 0.519001 0C0.232365 0 0 0.232365 0 0.519001C0 0.805637 0.232365 1.038 0.519001 1.038Z" fill="white" fill-opacity="0.643006"/>
+        </svg>
+      </g>
+      <g transform="translate(55.176 70.976)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.624001 1.248C0.968626 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968626 0 0.624001 0C0.279375 0 0 0.279375 0 0.624001C0 0.968626 0.279375 1.248 0.624001 1.248Z" fill="white" fill-opacity="0.883371"/>
+        </svg>
+      </g>
+      <g transform="translate(55.291 78.291)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.018" height="1.018" viewBox="0 0 1.018 1.018" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.508999 1.018C0.790112 1.018 1.018 0.790116 1.018 0.509003C1.018 0.22789 0.790112 0 0.508999 0C0.227886 0 0 0.22789 0 0.509003C0 0.790116 0.227886 1.018 0.508999 1.018Z" fill="white" fill-opacity="0.621044"/>
+        </svg>
+      </g>
+      <g transform="translate(55.186 85.386)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.613998 1.228C0.953101 1.228 1.228 0.953101 1.228 0.613998C1.228 0.274896 0.953101 0 0.613998 0C0.274896 0 0 0.274896 0 0.613998C0 0.953101 0.274896 1.228 0.613998 1.228Z" fill="white" fill-opacity="0.861409"/>
+        </svg>
+      </g>
+      <g transform="translate(55.3 92.7)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.599082"/>
+        </svg>
+      </g>
+      <g transform="translate(62.434 6.234)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.566002 1.132C0.878595 1.132 1.132 0.878593 1.132 0.566C1.132 0.253407 0.878595 0 0.566002 0C0.253409 0 0 0.253407 0 0.566C0 0.878593 0.253409 1.132 0.566002 1.132Z" fill="white" fill-opacity="0.689778"/>
+        </svg>
+      </g>
+      <g transform="translate(62.481 13.481)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.519001 1.038C0.805637 1.038 1.038 0.805636 1.038 0.519C1.038 0.232364 0.805637 0 0.519001 0C0.232365 0 0 0.232364 0 0.519C0 0.805636 0.232365 1.038 0.519001 1.038Z" fill="white" fill-opacity="0.589185"/>
+        </svg>
+      </g>
+      <g transform="translate(62.31 20.51)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.689999 1.38C1.07108 1.38 1.38 1.07108 1.38 0.690001C1.38 0.308924 1.07108 0 0.689999 0C0.308922 0 0 0.308924 0 0.690001C0 1.07108 0.308922 1.38 0.689999 1.38Z" fill="white" fill-opacity="0.949881"/>
+        </svg>
+      </g>
+      <g transform="translate(62.357 27.757)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.286" height="1.286" viewBox="0 0 1.286 1.286" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.643002 1.286C0.998121 1.286 1.286 0.998119 1.286 0.643C1.286 0.287881 0.998121 0 0.643002 0C0.287882 0 0 0.287881 0 0.643C0 0.998119 0.287882 1.286 0.643002 1.286Z" fill="white" fill-opacity="0.849289"/>
+        </svg>
+      </g>
+      <g transform="translate(62.405 35.005)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.19" height="1.19" viewBox="0 0 1.19 1.19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.595001 1.19C0.923611 1.19 1.19 0.923607 1.19 0.594997C1.19 0.266388 0.923611 0 0.595001 0C0.266392 0 0 0.266388 0 0.594997C0 0.923607 0.266392 1.19 0.595001 1.19Z" fill="white" fill-opacity="0.750133"/>
+        </svg>
+      </g>
+      <g transform="translate(62.453 42.253)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.547001 1.094C0.849101 1.094 1.094 0.849101 1.094 0.547001C1.094 0.244901 0.849101 0 0.547001 0C0.244901 0 0 0.244901 0 0.547001C0 0.849101 0.244901 1.094 0.547001 1.094Z" fill="white" fill-opacity="0.649541"/>
+        </svg>
+      </g>
+      <g transform="translate(62.5 49.5)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.548948"/>
+        </svg>
+      </g>
+      <g transform="translate(62.329 56.529)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671001 1.342C1.04158 1.342 1.342 1.04158 1.342 0.671001C1.342 0.300418 1.04158 0 0.671001 0C0.300418 0 0 0.300418 0 0.671001C0 1.04158 0.300418 1.342 0.671001 1.342Z" fill="white" fill-opacity="0.909644"/>
+        </svg>
+      </g>
+      <g transform="translate(62.376 63.776)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.624001 1.248C0.968626 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968626 0 0.624001 0C0.279375 0 0 0.279375 0 0.624001C0 0.968626 0.279375 1.248 0.624001 1.248Z" fill="white" fill-opacity="0.809052"/>
+        </svg>
+      </g>
+      <g transform="translate(62.424 71.024)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.152" viewBox="0 0 1.152 1.152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.576 1.152C0.894116 1.152 1.152 0.894112 1.152 0.575996C1.152 0.25788 0.894116 0 0.576 0C0.257884 0 0 0.25788 0 0.575996C0 0.894112 0.257884 1.152 0.576 1.152Z" fill="white" fill-opacity="0.709896"/>
+        </svg>
+      </g>
+      <g transform="translate(62.472 78.272)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.609304"/>
+        </svg>
+      </g>
+      <g transform="translate(62.3 85.3)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.39999" viewBox="0 0 1.4 1.39999" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700001 1.39999C1.0866 1.39999 1.4 1.0866 1.4 0.699997C1.4 0.313398 1.0866 0 0.700001 0C0.313401 0 0 0.313398 0 0.699997C0 1.0866 0.313401 1.39999 0.700001 1.39999Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(62.348 92.548)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.869407"/>
+        </svg>
+      </g>
+      <g transform="translate(69.624 6.224)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.152" viewBox="0 0 1.152 1.152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.575996 1.152C0.894112 1.152 1.152 0.894116 1.152 0.576C1.152 0.257884 0.894112 0 0.575996 0C0.25788 0 0 0.257884 0 0.576C0 0.894116 0.25788 1.152 0.575996 1.152Z" fill="white" fill-opacity="0.724687"/>
+        </svg>
+      </g>
+      <g transform="translate(69.605 13.405)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.18999" height="1.19" viewBox="0 0 1.18999 1.19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.594994 1.19C0.923603 1.19 1.18999 0.92361 1.18999 0.595C1.18999 0.266391 0.923603 0 0.594994 0C0.266384 0 0 0.266391 0 0.595C0 0.92361 0.266384 1.19 0.594994 1.19Z" fill="white" fill-opacity="0.765197"/>
+        </svg>
+      </g>
+      <g transform="translate(69.586 20.586)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.613998 1.228C0.953101 1.228 1.228 0.953103 1.228 0.614C1.228 0.274897 0.953101 0 0.613998 0C0.274896 0 0 0.274897 0 0.614C0 0.953103 0.274896 1.228 0.613998 1.228Z" fill="white" fill-opacity="0.805708"/>
+        </svg>
+      </g>
+      <g transform="translate(69.567 27.767)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632996 1.266C0.982592 1.266 1.266 0.982596 1.266 0.632999C1.266 0.283403 0.982592 0 0.632996 0C0.283399 0 0 0.283403 0 0.632999C0 0.982596 0.283399 1.266 0.632996 1.266Z" fill="white" fill-opacity="0.848469"/>
+        </svg>
+      </g>
+      <g transform="translate(69.548 34.948)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.651997C1.304 0.291907 1.01209 0 0.652 0C0.291911 0 0 0.291907 0 0.651997C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.888979"/>
+        </svg>
+      </g>
+      <g transform="translate(69.529 42.129)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.670998 1.342C1.04158 1.342 1.342 1.04158 1.342 0.670998C1.342 0.300415 1.04158 0 0.670998 0C0.300415 0 0 0.300415 0 0.670998C0 1.04158 0.300415 1.342 0.670998 1.342Z" fill="white" fill-opacity="0.92949"/>
+        </svg>
+      </g>
+      <g transform="translate(69.51 49.31)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.38" height="1.38" viewBox="0 0 1.38 1.38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.689995 1.38C1.07107 1.38 1.38 1.07108 1.38 0.689999C1.38 0.308922 1.07107 0 0.689995 0C0.308918 0 0 0.308922 0 0.689999C0 1.07108 0.308918 1.38 0.689995 1.38Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(69.71 56.71)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.980003" height="0.98" viewBox="0 0 0.980003 0.98" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.489998 0.98C0.760617 0.98 0.980003 0.760621 0.980003 0.490002C0.980003 0.219382 0.760617 0 0.489998 0C0.219378 0 0 0.219382 0 0.490002C0 0.760621 0.219378 0.98 0.489998 0.98Z" fill="white" fill-opacity="0.540139"/>
+        </svg>
+      </g>
+      <g transform="translate(69.691 63.891)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.018" height="1.018" viewBox="0 0 1.018 1.018" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.508995 1.018C0.790108 1.018 1.018 0.790116 1.018 0.509003C1.018 0.22789 0.790108 0 0.508995 0C0.227882 0 0 0.22789 0 0.509003C0 0.790116 0.227882 1.018 0.508995 1.018Z" fill="white" fill-opacity="0.58065"/>
+        </svg>
+      </g>
+      <g transform="translate(69.672 71.072)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.623411"/>
+        </svg>
+      </g>
+      <g transform="translate(69.653 78.253)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.546997 1.094C0.849097 1.094 1.094 0.849104 1.094 0.547005C1.094 0.244905 0.849097 0 0.546997 0C0.244897 0 0 0.244905 0 0.547005C0 0.849104 0.244897 1.094 0.546997 1.094Z" fill="white" fill-opacity="0.663921"/>
+        </svg>
+      </g>
+      <g transform="translate(69.634 85.434)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.565994 1.132C0.878587 1.132 1.132 0.878595 1.132 0.566002C1.132 0.253409 0.878587 0 0.565994 0C0.253401 0 0 0.253409 0 0.566002C0 0.878595 0.253401 1.132 0.565994 1.132Z" fill="white" fill-opacity="0.704432"/>
+        </svg>
+      </g>
+      <g transform="translate(69.615 92.615)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17001" height="1.17001" viewBox="0 0 1.17001 1.17001" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17001C0.908086 1.17001 1.17001 0.908086 1.17001 0.584999C1.17001 0.261912 0.908086 0 0.584999 0C0.261912 0 0 0.261912 0 0.584999C0 0.908086 0.261912 1.17001 0.584999 1.17001Z" fill="white" fill-opacity="0.744942"/>
+        </svg>
+      </g>
+      <g transform="translate(76.815 6.215)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17" viewBox="0 0 1.17 1.17" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17C0.908086 1.17 1.17 0.908087 1.17 0.585C1.17 0.261913 0.908086 0 0.584999 0C0.261912 0 0 0.261913 0 0.585C0 0.908087 0.261912 1.17 0.584999 1.17Z" fill="white" fill-opacity="0.730884"/>
+        </svg>
+      </g>
+      <g transform="translate(76.729 13.329)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.671005 1.342C1.04159 1.342 1.342 1.04158 1.342 0.671C1.342 0.300416 1.04159 0 0.671005 0C0.300422 0 0 0.300416 0 0.671C0 1.04158 0.300422 1.342 0.671005 1.342Z" fill="white" fill-opacity="0.906837"/>
+        </svg>
+      </g>
+      <g transform="translate(76.862 20.662)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.076" height="1.076" viewBox="0 0 1.076 1.076" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.538002 1.076C0.835131 1.076 1.076 0.835129 1.076 0.538C1.076 0.240871 0.835131 0 0.538002 0C0.240873 0 0 0.240871 0 0.538C0 0.835129 0.240873 1.076 0.538002 1.076Z" fill="white" fill-opacity="0.627116"/>
+        </svg>
+      </g>
+      <g transform="translate(76.776 27.776)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.248" height="1.248" viewBox="0 0 1.248 1.248" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.624001 1.248C0.968626 1.248 1.248 0.968626 1.248 0.624001C1.248 0.279375 0.968626 0 0.624001 0C0.279375 0 0 0.279375 0 0.624001C0 0.968626 0.279375 1.248 0.624001 1.248Z" fill="white" fill-opacity="0.807581"/>
+        </svg>
+      </g>
+      <g transform="translate(76.91 35.11)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="0.979996" height="0.98" viewBox="0 0 0.979996 0.98" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.489998 0.98C0.760617 0.98 0.979996 0.760617 0.979996 0.489998C0.979996 0.219378 0.760617 0 0.489998 0C0.219378 0 0 0.219378 0 0.489998C0 0.760617 0.219378 0.98 0.489998 0.98Z" fill="white" fill-opacity="0.52786"/>
+        </svg>
+      </g>
+      <g transform="translate(76.824 42.224)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.152" height="1.152" viewBox="0 0 1.152 1.152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.576004 1.152C0.89412 1.152 1.152 0.894116 1.152 0.576C1.152 0.257884 0.89412 0 0.576004 0C0.257888 0 0 0.257884 0 0.576C0 0.894116 0.257888 1.152 0.576004 1.152Z" fill="white" fill-opacity="0.708326"/>
+        </svg>
+      </g>
+      <g transform="translate(76.738 49.338)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.324" height="1.324" viewBox="0 0 1.324 1.324" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.662003 1.324C1.02762 1.324 1.324 1.02761 1.324 0.661999C1.324 0.296386 1.02762 0 0.662003 0C0.29639 0 0 0.296386 0 0.661999C0 1.02761 0.29639 1.324 0.662003 1.324Z" fill="white" fill-opacity="0.888791"/>
+        </svg>
+      </g>
+      <g transform="translate(76.872 56.672)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.60907"/>
+        </svg>
+      </g>
+      <g transform="translate(76.786 63.786)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.613998 1.228C0.953101 1.228 1.228 0.953105 1.228 0.614002C1.228 0.274899 0.953101 0 0.613998 0C0.274896 0 0 0.274899 0 0.614002C0 0.953105 0.274896 1.228 0.613998 1.228Z" fill="white" fill-opacity="0.789535"/>
+        </svg>
+      </g>
+      <g transform="translate(76.7 70.9)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.700005 1.4C1.0866 1.4 1.4 1.0866 1.4 0.699997C1.4 0.313398 1.0866 0 0.700005 0C0.313405 0 0 0.313398 0 0.699997C0 1.0866 0.313405 1.4 0.700005 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(76.834 78.234)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.566002 1.132C0.878595 1.132 1.132 0.878595 1.132 0.566002C1.132 0.253409 0.878595 0 0.566002 0C0.253409 0 0 0.253409 0 0.566002C0 0.878595 0.253409 1.132 0.566002 1.132Z" fill="white" fill-opacity="0.690279"/>
+        </svg>
+      </g>
+      <g transform="translate(76.748 85.348)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.870744"/>
+        </svg>
+      </g>
+      <g transform="translate(76.881 92.681)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.038" viewBox="0 0 1.038 1.038" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.519005 1.038C0.805641 1.038 1.038 0.805633 1.038 0.518997C1.038 0.232361 0.805641 0 0.519005 0C0.232369 0 0 0.232361 0 0.518997C0 0.805633 0.232369 1.038 0.519005 1.038Z" fill="white" fill-opacity="0.586512"/>
+        </svg>
+      </g>
+      <g transform="translate(84.005 6.205)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.19" height="1.19" viewBox="0 0 1.19 1.19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.595001 1.19C0.923611 1.19 1.19 0.92361 1.19 0.595C1.19 0.266391 0.923611 0 0.595001 0C0.266392 0 0 0.266391 0 0.595C0 0.92361 0.266392 1.19 0.595001 1.19Z" fill="white" fill-opacity="0.764808"/>
+        </svg>
+      </g>
+      <g transform="translate(84.072 13.472)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.056" height="1.056" viewBox="0 0 1.056 1.056" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.528 1.056C0.819606 1.056 1.056 0.819606 1.056 0.528C1.056 0.236394 0.819606 0 0.528 0C0.236394 0 0 0.236394 0 0.528C0 0.819606 0.236394 1.056 0.528 1.056Z" fill="white" fill-opacity="0.615577"/>
+        </svg>
+      </g>
+      <g transform="translate(83.919 20.519)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.362" height="1.362" viewBox="0 0 1.362 1.362" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.681 1.362C1.05711 1.362 1.362 1.05711 1.362 0.681002C1.362 0.304896 1.05711 0 0.681 0C0.304894 0 0 0.304896 0 0.681002C0 1.05711 0.304894 1.362 0.681 1.362Z" fill="white" fill-opacity="0.932692"/>
+        </svg>
+      </g>
+      <g transform="translate(83.986 27.786)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.228" height="1.228" viewBox="0 0 1.228 1.228" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.613998 1.228C0.953101 1.228 1.228 0.953103 1.228 0.614C1.228 0.274897 0.953101 0 0.613998 0C0.274896 0 0 0.274897 0 0.614C0 0.953103 0.274896 1.228 0.613998 1.228Z" fill="white" fill-opacity="0.802115"/>
+        </svg>
+      </g>
+      <g transform="translate(84.053 35.053)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.094" height="1.094" viewBox="0 0 1.094 1.094" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.546997 1.094C0.849097 1.094 1.094 0.849097 1.094 0.546997C1.094 0.244897 0.849097 0 0.546997 0C0.244897 0 0 0.244897 0 0.546997C0 0.849097 0.244897 1.094 0.546997 1.094Z" fill="white" fill-opacity="0.652885"/>
+        </svg>
+      </g>
+      <g transform="translate(83.9 42.1)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.4" height="1.4" viewBox="0 0 1.4 1.4" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.699997 1.4C1.0866 1.4 1.4 1.0866 1.4 0.700001C1.4 0.313401 1.0866 0 0.699997 0C0.313398 0 0 0.313401 0 0.700001C0 1.0866 0.313398 1.4 0.699997 1.4Z" fill="white" fill-opacity="0.97"/>
+        </svg>
+      </g>
+      <g transform="translate(83.967 49.367)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.266" height="1.266" viewBox="0 0 1.266 1.266" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.632996 1.266C0.982592 1.266 1.266 0.982596 1.266 0.632999C1.266 0.283403 0.982592 0 0.632996 0C0.283399 0 0 0.283403 0 0.632999C0 0.982596 0.283399 1.266 0.632996 1.266Z" fill="white" fill-opacity="0.839423"/>
+        </svg>
+      </g>
+      <g transform="translate(84.034 56.634)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.132" height="1.132" viewBox="0 0 1.132 1.132" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.566002 1.132C0.878595 1.132 1.132 0.878595 1.132 0.566002C1.132 0.253409 0.878595 0 0.566002 0C0.253409 0 0 0.253409 0 0.566002C0 0.878595 0.253409 1.132 0.566002 1.132Z" fill="white" fill-opacity="0.690192"/>
+        </svg>
+      </g>
+      <g transform="translate(84.1 63.9)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1" height="1" viewBox="0 0 1 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.5 1C0.776142 1 1 0.776142 1 0.5C1 0.223858 0.776142 0 0.5 0C0.223858 0 0 0.223858 0 0.5C0 0.776142 0.223858 1 0.5 1Z" fill="white" fill-opacity="0.559615"/>
+        </svg>
+      </g>
+      <g transform="translate(83.948 70.948)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.304" height="1.304" viewBox="0 0 1.304 1.304" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.652 1.304C1.01209 1.304 1.304 1.01209 1.304 0.652C1.304 0.291911 1.01209 0 0.652 0C0.291911 0 0 0.291911 0 0.652C0 1.01209 0.291911 1.304 0.652 1.304Z" fill="white" fill-opacity="0.876731"/>
+        </svg>
+      </g>
+      <g transform="translate(84.015 78.215)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.17" height="1.17001" viewBox="0 0 1.17 1.17001" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.584999 1.17001C0.908086 1.17001 1.17 0.908093 1.17 0.585007C1.17 0.26192 0.908086 0 0.584999 0C0.261912 0 0 0.26192 0 0.585007C0 0.908093 0.261912 1.17001 0.584999 1.17001Z" fill="white" fill-opacity="0.7275"/>
+        </svg>
+      </g>
+      <g transform="translate(84.081 85.481)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.038" height="1.03799" viewBox="0 0 1.038 1.03799" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.518997 1.03799C0.805633 1.03799 1.038 0.805633 1.038 0.518997C1.038 0.232361 0.805633 0 0.518997 0C0.232361 0 0 0.232361 0 0.518997C0 0.805633 0.232361 1.03799 0.518997 1.03799Z" fill="white" fill-opacity="0.596923"/>
+        </svg>
+      </g>
+      <g transform="translate(83.929 92.529)">
+        <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1.342" height="1.342" viewBox="0 0 1.342 1.342" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.670998 1.342C1.04158 1.342 1.342 1.04158 1.342 0.670998C1.342 0.300415 1.04158 0 0.670998 0C0.300415 0 0 0.300415 0 0.670998C0 1.04158 0.300415 1.342 0.670998 1.342Z" fill="white" fill-opacity="0.914038"/>
+        </svg>
+      </g>
+    </g>
+  </defs>
+  <use href="#reference-dots" />
+  <use href="#reference-dots" x="86.4" />
+</svg>

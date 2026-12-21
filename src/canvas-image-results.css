@@ -1,0 +1,328 @@
+.canvas-image-node {
+  --canvas-result-top: calc(var(--canvas-image-label-height) + var(--canvas-image-label-gap));
+}
+
+.canvas-result-stack, .canvas-result-gallery {
+  position: absolute;
+  inset: var(--canvas-result-top) 0 auto;
+  height: var(--canvas-image-height);
+  pointer-events: none;
+}
+
+.canvas-result-stack { z-index: -1; }
+
+.canvas-result-stack::before, .canvas-result-stack[data-double]::after {
+  position: absolute;
+  inset: 0;
+  border: .5px solid rgb(255 255 255 / .12);
+  border-radius: var(--canvas-image-radius);
+  background: #212121;
+  opacity: 0;
+  transform: translate(0, 0) rotate(0deg);
+  transition:
+    transform 160ms cubic-bezier(.36, 0, .42, 1) var(--stack-close-delay),
+    opacity 100ms ease-in calc(var(--stack-close-delay) + 60ms);
+  content: '';
+}
+
+.canvas-result-stack::before {
+  --stack-close-delay: 50ms;
+  --stack-open-delay: 0ms;
+  --stack-open-duration: 240ms;
+  --stack-open-easing: cubic-bezier(.22, .66, .38, 1.9);
+  --stack-x: 6px;
+  --stack-y: 1px;
+  --stack-angle: 5deg;
+  z-index: 1;
+}
+
+.canvas-result-stack::after {
+  --stack-close-delay: 28ms;
+  --stack-open-delay: 32ms;
+  --stack-open-duration: 248ms;
+  --stack-open-easing: cubic-bezier(.22, .66, .36, 1.62);
+  --stack-x: 13px;
+  --stack-y: -2px;
+  --stack-angle: 10deg;
+}
+
+.canvas-result-stack[data-open]::before,
+.canvas-result-stack[data-open][data-double]::after {
+  opacity: 1;
+  transform: translate(var(--stack-x), var(--stack-y)) rotate(var(--stack-angle));
+  transition:
+    transform var(--stack-open-duration) var(--stack-open-easing) var(--stack-open-delay),
+    opacity 75ms ease-out var(--stack-open-delay);
+}
+
+.canvas-result-stack[data-stack-motion]::before,
+.canvas-result-stack[data-stack-motion="2"]::after { visibility: hidden; }
+
+.canvas-image-node.is-selected:has(> .canvas-result-count) { --canvas-card-border: #b0b0b0; }
+
+.canvas-image-node > .canvas-result-count {
+  position: absolute;
+  z-index: 3;
+  top: calc(var(--canvas-result-top) + 5.5px);
+  right: 8.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 16px;
+  padding-inline: 8px 6px;
+  border-radius: 999px;
+  background: rgb(0 0 0 / .71);
+  backdrop-filter: blur(1.05px);
+  color: #f2f2f2;
+  font-size: 9px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 2px;
+  pointer-events: none;
+  cursor: pointer;
+  transition: opacity 90ms ease-out, translate 120ms ease-out, visibility 0s linear 120ms;
+}
+
+.canvas-image-node > .canvas-result-count[data-present] {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+  pointer-events: auto;
+  transition: opacity 110ms ease-out 170ms, translate 110ms ease-out 170ms, visibility 0s linear;
+}
+
+.canvas-image-node > .canvas-result-count[data-present]:where([inert]) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 90ms ease-out, visibility 0s linear 90ms;
+}
+
+@starting-style {
+  .canvas-result-stack[data-open]::before,
+  .canvas-result-stack[data-open][data-double]::after {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  .canvas-image-node > .canvas-result-count[data-present] {
+    opacity: 0;
+    translate: 0 2px;
+  }
+}
+
+.canvas-result-chevron {
+  width: 8px;
+  height: 8px;
+  rotate: 0deg;
+  transition: rotate 160ms cubic-bezier(.22, .68, .35, 1);
+}
+
+.canvas-result-count:is(:hover, [aria-expanded="true"]) .canvas-result-chevron { rotate: -90deg; }
+
+.canvas-result-gallery { z-index: 2; }
+.canvas-result-front { position: absolute; inset: 0; container-type: inline-size; }
+
+.canvas-result-gallery[data-stack-motion] { z-index: auto; }
+.canvas-result-gallery[data-stack-motion] > .canvas-result-strip { z-index: 1; }
+.canvas-result-gallery[data-stack-motion] > :is(.canvas-result-front, .canvas-result-batches),
+.canvas-image-node:has(> .canvas-result-gallery[data-stack-motion]) > .canvas-image-placeholder { z-index: 2; }
+.canvas-result-gallery[inert] .canvas-result-tile { pointer-events: none; }
+
+.canvas-result-strip {
+  --canvas-result-gap: 16px;
+  position: absolute;
+  top: 0;
+  left: calc(100% + var(--canvas-result-gap));
+  display: flex;
+  gap: var(--canvas-result-gap);
+}
+
+.canvas-result-tile {
+  position: relative;
+  width: var(--canvas-image-width);
+  height: var(--canvas-image-height);
+  overflow: hidden;
+  border-radius: var(--canvas-image-radius);
+  background: #171717;
+  container-type: inline-size;
+  pointer-events: auto;
+}
+
+.canvas-result-gallery[data-stack-motion] .canvas-result-tile {
+  z-index: var(--canvas-result-stack-order);
+  background: #212121;
+  box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .12);
+}
+
+.canvas-result-pictures {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.canvas-result-pictures > .canvas-batch-picture,
+.canvas-image-placeholder > img.canvas-batch-picture {
+  --canvas-picture-bleed: calc(2px * var(--canvas-ui-scale, 1));
+  position: absolute;
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--canvas-picture-width, 100%) + var(--canvas-picture-bleed));
+  height: calc(var(--canvas-picture-height, 100%) + var(--canvas-picture-bleed));
+  translate: -50% -50%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.canvas-batch-picture[data-batch-picture="base"] { z-index: 0; }
+.canvas-batch-picture[data-batch-picture="enter"],
+.canvas-batch-picture[data-batch-picture="uncover"] { z-index: 1; }
+.canvas-batch-picture[data-batch-picture="hidden"],
+.canvas-result-tile[data-batch-tile="hidden"] { opacity: 0; pointer-events: none; }
+
+.canvas-batch-picture[data-batch-picture="enter"],
+.canvas-result-tile[data-batch-tile="enter"] {
+  animation: canvas-batch-reveal var(--canvas-batch-duration) ease-in-out both;
+}
+
+.canvas-batch-picture[data-batch-picture="uncover"],
+.canvas-result-tile[data-batch-tile="exit"] {
+  animation: canvas-batch-reveal var(--canvas-batch-duration) ease-in-out reverse both;
+}
+
+@keyframes canvas-batch-reveal {
+  0%, 28.57% { opacity: 0; }
+  71.43%, 100% { opacity: 1; }
+}
+
+.canvas-image-node[data-batch-transition="animating"] .canvas-result-actions { opacity: 0; }
+
+.canvas-result-actions {
+  position: absolute;
+  inset: 5.5px 8.5px auto 7.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.canvas-result-action-icons { display: flex; align-items: center; gap: 4px; }
+
+.canvas-result-actions button {
+  display: grid;
+  place-items: center;
+  min-width: 16.5px;
+  height: 16.5px;
+  border-radius: 99px;
+  background: rgb(0 0 0 / .71);
+  color: #f2f2f2;
+  backdrop-filter: blur(1.05px);
+  cursor: pointer;
+}
+
+.canvas-result-actions button:disabled { opacity: .55; cursor: var(--default-cursor); }
+.canvas-result-actions button:not(:disabled):is(:hover, :focus-visible) { background: #2b2b2b; }
+.canvas-result-actions img { width: 7.6px; height: 7.6px; }
+.canvas-result-actions .canvas-result-make-main { flex: none; width: 44px; padding-inline: 4px; font-size: 8px; }
+
+@container (max-width: 118px) {
+  .canvas-result-actions { bottom: 5.5px; align-items: flex-start; }
+  .canvas-result-actions .canvas-result-make-main { position: absolute; right: 0; bottom: 0; }
+}
+
+.canvas-result-tile:is(:hover, :focus-within) .canvas-result-actions,
+.canvas-image-placeholder:hover ~ .canvas-result-gallery .canvas-result-front .canvas-result-actions,
+.canvas-result-front .canvas-result-actions:is(:hover, :focus-within) { opacity: 1; }
+
+.canvas-result-tile:is(:hover, :focus-within) .canvas-result-actions button,
+.canvas-image-placeholder:hover ~ .canvas-result-gallery .canvas-result-front button,
+.canvas-result-front .canvas-result-actions:is(:hover, :focus-within) button { pointer-events: auto; }
+
+.canvas-result-error {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: rgb(0 0 0 / .85);
+  color: #fff;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.canvas-result-batches {
+  --batch-button-width: 21px;
+  --batch-button-gap: 2px;
+  position: absolute;
+  top: calc(100% + 3px);
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: var(--batch-button-gap);
+}
+
+.canvas-result-batches button {
+  display: grid;
+  place-items: center;
+  width: var(--batch-button-width);
+  height: 13px;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.canvas-result-batches button::after {
+  width: 10px;
+  height: 3px;
+  border-radius: 99px;
+  background: #5f5f5f;
+  content: '';
+}
+
+.canvas-result-batches button[aria-pressed="true"]::after { opacity: 0; }
+.canvas-result-batches button[aria-busy="true"]::after { background: #a6a6a6; }
+.canvas-result-batches button:not([aria-pressed="true"]):is(:hover, :focus-visible)::after { background: #a6a6a6; }
+
+.canvas-result-batch-highlight {
+  position: absolute;
+  z-index: 1;
+  top: 5px;
+  left: calc((var(--batch-button-width) - 17px) / 2);
+  width: 17px;
+  height: 3px;
+  border-radius: 99px;
+  background: #f2f2f2;
+  transform: translateX(calc(var(--canvas-result-batch-index) * (var(--batch-button-width) + var(--batch-button-gap))));
+  transition: transform var(--canvas-batch-duration) cubic-bezier(.42, 0, .58, 1);
+  pointer-events: none;
+}
+
+.canvas-result-batch-error {
+  position: absolute;
+  left: calc(100% + 8px);
+  color: #d8d8d8;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.canvas.is-pan-ready [data-canvas-result-control],
+.canvas.is-pan-ready [data-canvas-result-control] button { cursor: grab; }
+.canvas:is(.is-connecting, .is-picking-reference) [data-canvas-result-control] { visibility: hidden; }
+
+@media (hover: none) {
+  .canvas-result-gallery .canvas-result-actions { opacity: 1; }
+  .canvas-result-gallery .canvas-result-actions button { pointer-events: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas-result-stack::before, .canvas-result-stack[data-double]::after,
+  .canvas-result-stack[data-open]::before, .canvas-result-stack[data-open][data-double]::after,
+  .canvas-image-node > .canvas-result-count, .canvas-image-node > .canvas-result-count[data-present],
+  .canvas-result-chevron, .canvas-result-actions, .canvas-result-batch-highlight { transition: none; }
+}

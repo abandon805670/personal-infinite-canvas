@@ -1,0 +1,57 @@
+[data-settings-page="logs"] .settings-nav-group button[aria-current="page"] > .setting-icon { filter: brightness(1.5); }
+.setting-logs { container-type: inline-size; }
+.setting-log-filters { display: grid; grid-template-columns: minmax(0, 1fr) 107px 114px; gap: 8px; margin: 18px 0 16px; }
+.setting-log-empty { display: grid; justify-items: center; padding: 42px 15px; text-align: center; }
+.setting-log-empty .setting-card-icon { width: 44px; height: 44px; border-radius: 13px; margin-bottom: 13px; }
+.setting-log-empty .setting-icon { width: 22px; height: 22px; }
+.setting-dialog .setting-log-empty p { font-size: 12px; margin-top: 5px; }
+.setting-log-row { min-width: 0; scroll-margin-block: 20px; --log-status: #A1A1AA; }
+.setting-log-row[data-status="running"] { --log-status: #2997FF; }
+.setting-log-row[data-status="completed"] { --log-status: #00D67D; }
+.setting-log-row:is([data-status="partial"], [data-status="paused"], [data-status="recovering"], [data-status="saving"]) { --log-status: #FFA800; }
+.setting-log-row[data-status="failed"] { --log-status: #FF453A; }
+.setting-log-toggle {
+  width: 100%; border-radius: inherit; display: flex; align-items: center; text-align: left;
+  padding: 15px 16px; gap: 12px; transition: background 120ms ease;
+}
+.setting-log-toggle:hover { background: #ffffff06; }
+.setting-log-info { display: grid; min-width: 0; flex: 1; gap: 3px; }
+.setting-log-info > span { display: flex; gap: 10px; align-items: center; min-width: 0; }
+.setting-log-info strong { font-weight: 550; font-size: 14px; }
+.setting-log-info strong, .setting-log-info small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.setting-log-status { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--log-status); flex: none; }
+.setting-log-status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.setting-log-toggle small, .setting-log-time { color: var(--setting-muted); font-size: 11px; }
+.setting-log-time { display: grid; gap: 6px; justify-items: end; font-variant-numeric: tabular-nums; }
+.setting-log-time time { color: #bdbdbd; font-size: 12px; }
+.setting-log-details { margin: 0 16px; border-top: 1px solid var(--setting-border); font-size: 12px; }
+.setting-log-details > .setting-inline { padding-top: 10px; color: var(--setting-muted); }
+.setting-log-details .setting-with-icon { font-size: 11px; font-variant-numeric: tabular-nums; }
+.setting-log-details dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; margin: 13px 0 16px; }
+.setting-log-details dl div { display: flex; gap: 10px; }
+.setting-log-details dt { color: var(--setting-muted); flex: 0 0 50px; }
+.setting-log-details dd { margin: 0; overflow-wrap: anywhere; color: #d5d5d5; }
+.setting-log-details .is-wide { grid-column: 1 / -1; }
+.setting-log-recover { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; line-height: 1.6; }
+.setting-log-recover > div { flex: 1 0 100%; overflow-wrap: anywhere; }
+.setting-log-recover [role="status"] { color: var(--setting-muted); }
+.setting-log-details details { border-top: 1px solid var(--setting-border); }
+.setting-log-details summary { cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 43px; }
+.setting-log-details summary::-webkit-details-marker { display: none; }
+.setting-log-details summary .setting-icon { margin-left: auto; transform: rotate(-90deg); }
+.setting-log-details details[open] .setting-icon { transform: none; }
+.setting-log-details pre {
+  max-height: 235px; margin: 0 0 14px; padding: 12px; white-space: pre-wrap; overflow-wrap: anywhere;
+  background: var(--setting-background); border-radius: 8px; font: 12px / 1.7 ui-monospace, monospace;
+  color: #ccc; user-select: text;
+}
+@container (max-width: 392px) {
+  .setting-log-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .setting-log-filters .setting-search { grid-column: 1 / -1; }
+  .setting-log-toggle { gap: 6px; padding-inline: 12px; }
+  .setting-log-toggle .setting-card-icon { display: none; }
+  .setting-log-info strong { font-size: 13px; }
+  .setting-log-time time { font-size: 11px; }
+  .setting-log-details { margin-inline: 12px; }
+  .setting-log-details dl { grid-template-columns: minmax(0, 1fr); }
+}

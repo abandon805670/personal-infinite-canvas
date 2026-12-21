@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="20" viewBox="0 0 19 20">
+  <defs>
+    <path id="arrow" d="M1.92617 0.181832C2.03007 -0.0606104 2.37377 -0.0606107 2.47767 0.181831L4.37871 4.61794C4.48427 4.86427 4.23848 5.11487 3.99015 5.01409L2.954 4.59359C2.47171 4.39786 1.93212 4.39786 1.44984 4.59359L0.413683 5.01409C0.16536 5.11487 -0.0804364 4.86427 0.0251246 4.61794L1.92617 0.181832Z"/>
+    <mask id="inside-arrow">
+      <use href="#arrow" fill="white"/>
+    </mask>
+  </defs>
+  <g transform="translate(-4.5 6.5) scale(3.57) rotate(-45)">
+    <use href="#arrow" fill="black"/>
+    <use href="#arrow" fill="none" stroke="white" stroke-width="0.6" mask="url(#inside-arrow)"/>
+  </g>
+</svg>

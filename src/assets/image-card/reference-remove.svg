@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Close-one (&#229;&#133;&#179;&#233;&#151;&#173;)">
+<foreignObject x="-11.7667" y="-11.7667" width="39.5333" height="39.5333"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(6.55px);clip-path:url(#bgblur_0_0_4_clip_path);height:100%;width:100%"></div></foreignObject><path id="Vector" data-figma-bg-blur-radius="13.1" d="M8 14.6667C11.6819 14.6667 14.6667 11.6819 14.6667 8C14.6667 4.3181 11.6819 1.33333 8 1.33333C4.3181 1.33333 1.33333 4.3181 1.33333 8C1.33333 11.6819 4.3181 14.6667 8 14.6667Z" fill="#232323"/>
+<path id="Vector_2" d="M9.88557 6.11458L6.11434 9.88582" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#F2F2F2"/>
+<path id="Vector_3" d="M6.11442 6.11458L9.88565 9.88582" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" stroke="#F2F2F2"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_4_clip_path" transform="translate(11.7667 11.7667)"><path d="M8 14.6667C11.6819 14.6667 14.6667 11.6819 14.6667 8C14.6667 4.3181 11.6819 1.33333 8 1.33333C4.3181 1.33333 1.33333 4.3181 1.33333 8C1.33333 11.6819 4.3181 14.6667 8 14.6667Z"/>
+</clipPath></defs>
+</svg>

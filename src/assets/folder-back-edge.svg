@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="195" viewBox="0 0 324 195">
+  <defs>
+    <filter id="inner-edge" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx="0.9" dy="1" result="offset"/>
+      <feComposite in="SourceAlpha" in2="offset" operator="out" result="edge"/>
+      <feFlood flood-color="white" flood-opacity=".26" result="light"/>
+      <feComposite in="light" in2="edge" operator="in"/>
+    </filter>
+  </defs>
+  <path d="M25.92 19.44C11.6047 19.44 0 31.0448 0 45.36V168.48C0 182.795 11.6048 194.4 25.92 194.4H298.08C312.395 194.4 324 182.795 324 168.48V25.92C324 11.6048 312.395 0 298.08 0H205.364C200.34 0 195.425 1.45989 191.216 4.2021L174.276 15.2379C170.066 17.9801 165.151 19.44 160.127 19.44H25.92Z" fill="white" filter="url(#inner-edge)"/>
+</svg>
